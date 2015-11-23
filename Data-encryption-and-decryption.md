@@ -17,8 +17,8 @@ encryptWithHmac(data, password) {
     salt = generateRandomData(saltSize);
     iv = generateRandomData(ivSize);
     concatenatedKeys = PBKDF2(password, salt, keySize + hmacKeySize);
-    encryptionKey = concatenatedKeys[0-keySize);
-    hmacKey = concatenatedKeys[keySize-hmacKeySize);
+    encryptionKey = concatenatedKeys[0 keySize);
+    hmacKey = concatenatedKeys[keySize hmacKeySize);
 
     aesCipher = initialiseAESCipher(encryptionKey);
     ciphertext.ciphertext = aesCipher.encrypt(data);
@@ -40,8 +40,8 @@ In short, a random salt and a random initialisation vector are generated. The sa
 ```
 decryptWithHmac(ciphertext, password) {
     concatenatedKeys = PBKDF2(password, ciphertext.salt, ciphertext.keySize + ciphertext.hmacKeySize);
-    encryptionKey = concatenatedKeys[0-ciphertext.keySize);
-    hmacKey = concatenatedKeys[ciphertext.keySize-ciphertext.hmacKeySize);
+    encryptionKey = concatenatedKeys[0 ciphertext.keySize);
+    hmacKey = concatenatedKeys[ciphertext.keySize ciphertext.hmacKeySize);
 
     if(ciphertext.hmac is present) {
         computedHmac = generateHMAC(hmacKey, ciphertext.salt, ciphertext.iv, ciphertext.ciphertext);
