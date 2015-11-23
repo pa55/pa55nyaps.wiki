@@ -1,4 +1,4 @@
-This article describes, in pseudo-code, the data encryption and decryption processes used in PA55 NYAPS. Such encryption/decryption processes are applied to password settings database files and (optionally) to QR codes corresponding to generated passwords.
+This article describes, in pseudo-code, the data encryption and decryption processes used in PA55 NYAPS. Such encryption/decryption are applied to protect password settings database files and (optionally) the QR codes corresponding to generated passwords.
 
 ## Cryptosystem and parameters
 
