@@ -11,3 +11,8 @@ This wiki will explain various aspects of the PA55 NYAPS open-source projects.
 
 * **File and QR code encryption and decryption** is described [[here|Data-encryption-and-decryption]].
 * **Deterministic password generation** is described [[here|Deterministic-password-generation]].
+
+### Encryption libraries used
+
+* Open-source Bouncy Castle in Java.
+* Apple Common Crypto in Objective C.
