@@ -39,7 +39,7 @@ In short, a random salt and a random initialisation vector are generated. The sa
 
 ```
 decryptWithHmac(ciphertext, password) {
-    concatenatedKeys = PBKDF2(password, ciphertext.salt, keySize + hmacKeySize);
+    concatenatedKeys = PBKDF2(password, ciphertext.salt, ciphertext.keySize + ciphertext.hmacKeySize);
     encryptionKey = concatenatedKeys[0-ciphertext.keySize);
     hmacKey = concatenatedKeys[ciphertext.keySize-ciphertext.hmacKeySize);
 
