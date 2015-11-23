@@ -1,1 +1,13 @@
-Welcome to the pa55nyaps wiki!
+# Welcome to the pa55nyaps wiki!
+
+This wiki will explain various aspects of the PA55 NYAPS open-source projects.
+
+## The different versions
+
+* **The main reference implementation** in Java is available [here](https://github.com/pa55/pa55nyaps).
+* **The iOS implementation** in Objective C is available [here](https://github.com/pa55/pa55nyaps-ios).
+
+## Explanations of core algorithms
+
+* **File and QR code encryption and decryption** is described [[here|Data-encryption-and-decryption]].
+* **Deterministic password generation** is described [[here|Deterministic-password-generation]].
