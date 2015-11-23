@@ -17,4 +17,4 @@ This wiki will explain various aspects of the PA55 NYAPS open-source projects.
 * Open-source Bouncy Castle in Java.
 * Apple Common Crypto in Objective C.
 
-**_Note that PA55 NYAPS DOES NOT define any encryption methods of its own but uses on standard AES 128-bits in counter (CTR) mode as implemented by the third-party open-source encryption libraries._**
+**_Note that PA55 NYAPS DOES NOT define any encryption methods of its own but uses the standard AES 128-bits in counter (CTR) mode as implemented by the third-party open-source encryption libraries._**
