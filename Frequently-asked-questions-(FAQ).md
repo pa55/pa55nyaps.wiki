@@ -12,6 +12,10 @@ The app uses encryption to encrypt personal data (password generation settings a
 
 The short answer is **no**. The longer answer is yes, it may be but that depends on how you use encryption in the forked version. Please **_do not_** consider the our assessment of exemption of this app as an automatic endorsement for exemption of any of its forks. To be on the safe side, you must analyse whether your forked repository contains code that should be subject to EAR or it should be exempt and/or if TSU notification is necessary. Ask an Export Counselor at BIS, [see contacts page](https://www.bis.doc.gov/index.php/about-bis/contact-bis) if you are in doubt.
 
+### I am based in a country that the US restricts exporting encryption to. Can I still download/use the code from this repository?
+
+Afraid that the answer is **definitely no**.
+
 ### This app uses encryption. Does it comply with French import restrictions on encryption?
 
 In our understanding, the French import restrictions on encryption code applies to non-standard encryption. This app uses international standard AES 128-bits and the code is open-source. Thus, it should not be restricted by French import laws. However, if you have any doubt and you are in a territory where French import control laws apply, please get in touch with them.
