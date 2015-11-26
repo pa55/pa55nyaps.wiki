@@ -1,12 +1,16 @@
 ## Overview
 
+### I found some bugs or have some suggestions for feature improvements that I want to report. How do I go about it?
+
+If it is about this desktop version, please use [the issues link of this repository](https://github.com/pa55/pa55nyaps/issues). If it is about the iOS equivalent, then please [use this link](https://github.com/pa55/pa55nyaps-ios/issues).
+
 ## Technical
 
 ## Legal
 
 ### This app uses encryption and is distributed from Github servers located in the USA. Has this app conformed with US export compliance requirements?
 
-The app uses encryption to encrypt personal data (password generation settings and passwords). The app is open-source and the binaries are made available free of charge. According to the requirements of EAR exemption of 5D002 classified source code detailed in the 740.13(e) ([click here to download](https://www.bis.doc.gov/index.php/forms-documents/doc_view/986-740)), the BIS and the NSA has been notified of the open-source URL of this repository and its [iOS equivalent](https://github.com/pa55/pa55nyaps-ios).
+The app uses encryption to encrypt personal data (password generation settings and passwords). The app is open-source and the binaries are made available free of charge. To the best of our understanding, according to the requirements of EAR exemption of 5D002 (Category 5 Part 2) classified source code detailed in the 740.13(e) ([click here to download](https://www.bis.doc.gov/index.php/forms-documents/doc_view/986-740)), the BIS and the NSA have been notified of the open-source URL of this repository and that of its [iOS equivalent](https://github.com/pa55/pa55nyaps-ios).
 
 ### Should my code be exempt from US export control in similar ways if I fork this repository?
 
