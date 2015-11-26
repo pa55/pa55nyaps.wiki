@@ -8,7 +8,7 @@
 
 The app uses encryption to encrypt personal data (password generation settings and passwords). The app is open-source and the binaries are made available free of charge. According to the requirements of EAR exemption of 5D002 classified source code detailed in the 740.13(e) ([click here to download](https://www.bis.doc.gov/index.php/forms-documents/doc_view/986-740)), the BIS and the NSA has been notified of the open-source URL of this repository and its [iOS equivalent](https://github.com/pa55/pa55nyaps-ios).
 
-### Should my code be exempt in similar ways if I fork this repository?
+### Should my code be exempt from US export control in similar ways if I fork this repository?
 
 The short answer is **no**. The longer answer is yes, it may be but that depends on how you use encryption in the forked version. Please **_do not_** consider the our assessment of exemption of this app as an automatic endorsement for exemption of any of its forks. To be on the safe side, you must analyse whether your forked repository contains code that should be subject to EAR or it should be exempt and/or if TSU notification is necessary. Ask an Export Counselor at BIS, [see contacts page](https://www.bis.doc.gov/index.php/about-bis/contact-bis) if you are in doubt.
 
