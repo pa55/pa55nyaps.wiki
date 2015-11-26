@@ -22,4 +22,4 @@ Afraid that the answer is **definitely no**.
 
 ### This app uses encryption. Does it comply with French import restrictions on encryption?
 
-In our understanding, the French import restrictions on encryption code applies to non-standard encryption. This app uses international standard AES 128-bits and the code is open-source. Thus, it should not be restricted by French import laws. However, if you have any doubt and you are in a territory where French import control laws apply, please get in touch with them.
+In our understanding, the French import restrictions on encryption code apply to non-standard encryption. This app uses open-source implementations of international standard AES 128-bits and the code of this app, itself, is open-source. Thus, it should not be restricted by French import laws. However, if you have any doubt and you are in a territory where French import control laws apply, please get in touch with the relevant department of the French government.
