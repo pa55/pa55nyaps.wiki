@@ -14,7 +14,7 @@ The app uses encryption to encrypt personal data (password generation settings a
 
 ### Should my code be exempt from US export control if I fork this repository or build a product based on this code?
 
-The short answer is **no**. The longer answer is yes, it may be but that depends on how you use encryption in the forked version. Unless stated otherwise, please **_do not_** consider our assessment of exemption of this app as an automatic endorsement for exemption of any of its forks. To be on the safe side, you should analyse whether your forked repository or application contains code that should be subject to EAR or it should be exempt and/or if TSU notification is necessary. Ask an Export Counselor at BIS, [see contacts page](https://www.bis.doc.gov/index.php/about-bis/contact-bis) if you are in doubt.
+The short answer is **no**. The longer answer is _yes, it may be_ but that depends on how you use encryption in the forked version. Unless stated otherwise, please **_do not_** consider our assessment of exemption of this app as an automatic endorsement for exemption of any of its forks. To be on the safe side, you should analyse whether your forked repository or application contains code that should be subject to EAR or it should be exempt and/or if TSU notification is necessary. Ask an Export Counselor at BIS, [see contacts page](https://www.bis.doc.gov/index.php/about-bis/contact-bis) if you are in doubt.
 
 ### I am based in a country for which an US embargo exists. Can I still download/use the code from this repository?
 
