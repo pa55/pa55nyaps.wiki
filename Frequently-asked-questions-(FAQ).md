@@ -24,6 +24,6 @@ Afraid that the answer is **definitely no**.
 
 In our understanding, the French import restrictions on encryption code apply to non-standard encryption. This app uses open-source implementations of international standard AES 128-bits and the code of this app, itself, is open-source. Thus, it should not be restricted by French import laws. However, if you have any doubt and you are in a territory where French import control laws apply, please get in touch with the relevant department of the French government.
 
-### The main developer and repository owner @anirbanbasu is based in Japan. What about Japanese export license on this software?
+### Some contributors to this repository as well as the repository owner(s) is/are based in Japan. What about Japanese export license on this software?
 
-Japanese export restrictions do not apply to the use of publicly available open-source implementations of internationally accepted standard encryption algorithms (AES 128-bits in CTR mode in our case). We have confirmed with [CISTEC](http://www.cistec.or.jp/english/) to ensure that our understanding is correct.
+Japanese export restrictions do not apply to the use of publicly available open-source implementations of internationally accepted standard encryption algorithms (AES 128-bits in CTR mode in our case). We have confirmed with [CISTEC](http://www.cistec.or.jp/english/) to ensure that our understanding is correct. This applies to the repository that publishes the iOS and Android versions of this software.
