@@ -12,7 +12,7 @@ generateStreamForPassword(masterSecret, passwordEntry.notes, issue, length, char
             dynamicHint += characterSet(characterType); //the entire character set for this type, e.g., [0-9] for "digits"
         }
     }
-    return PBKDF2(masterSecret, dynamicHint, AESCryptoststem.keySize * 2);
+    return PBKDF2(masterSecret, dynamicHint, AESCryptosystem.keySize * 2);
 }
 ```
 
